@@ -52,7 +52,7 @@ Another helpful link:
 http://stackoverflow.com/questions/20380333/cyclic-dependencies-and-interfaces-in-golang
 An architecture which support this is:
 http://manuel.kiessling.net/2012/09/28/applying-the-clean-architecture-to-go-applications/
-7. The Go community has finally converged on a single package management methodology: modules.  Francis Campoy has a good introductory to it in his "Just FOr Func" series:  https://www.youtube.com/watch?v=aeF3l-zmPsY
+7. The Go community has finally converged on a single package management methodology: modules.  Francis Campoy has a good introductory to it in his "Just For Func" series:  https://www.youtube.com/watch?v=aeF3l-zmPsY
 7. Simple private/public model for package variable visibility.  Variables that begin with uppercase letters are visible to callers outside the package, and variables that don't are private to the package.
 8. Variables are statically typed, so you can't store the wrong type of data in a variable.  This eliminates a whole class of programming errors.
 9. Compiled.  The (fast) compiler catches many errors that, if you were using a dynamically-typed scripting language (like Perl or Python), could only be caught by testing.
