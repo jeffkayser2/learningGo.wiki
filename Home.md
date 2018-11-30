@@ -18,6 +18,8 @@ Authors: William Kennedy with Brian Ketelsen and Erik St. Martin
 
 It's a good book, covering some of the same material as the previous book, but also bit and pieces of other useful Go stuff.
 
+William has a really great Golang blog too: https://www.ardanlabs.com/blog/
+
 ## Go Web Programming
 
 Author: Sau Sheong Chang
