@@ -86,3 +86,4 @@ https://dave.cheney.net/2016/06/12/stack-traces-and-the-errors-package
 
 20. Reflection is supported by the "reflect" package.  Useful add-on packages related to reflection:
 https://blog.gopheracademy.com/birthday-bash-2014/advanced-reflection-with-go-at-hashicorp/
+21. Oracle Database Connectivity.  Unfortunately, there is no Go native Oracle DB driver.  However, there is a C-based driver: https://github.com/go-goracle/goracle.  This is based on the C-based library ODPI-C: https://github.com/oracle/odpi.  More details here: https://oracle.github.io/odpi.  A blog articles shows how you can use it: https://blogs.oracle.com/developers/how-to-connect-a-go-program-to-oracle-database-using-goracle.  
