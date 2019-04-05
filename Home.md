@@ -12,6 +12,12 @@ https://en.wikipedia.org/wiki/Brian_Kernighan
 
 This book reminds me of the K&R C book.  Will probably be as impactful.  This is my main Go book.
 
+## Hands-On Dependency Injection in Go
+
+Authors: Corey Scott
+
+Very insightful.  Dependency injection can help resolve circular package references.  This is a big deal, because if you have circular package references, your Go program will not compile.
+
 ## Go In Action
 
 Authors: William Kennedy with Brian Ketelsen and Erik St. Martin
