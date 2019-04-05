@@ -1,7 +1,7 @@
 # Learning about Go programming
 Books: https://github.com/golang/go/wiki/Books
 
-I have purchased 3 Go books:
+I have purchased a large number of Go books.  My favorites:
 
 ## The Go Programming Language
 
