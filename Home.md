@@ -39,7 +39,9 @@ https://dave.cheney.net/resources-for-new-go-programmers
 # Common pitfalls for new Go developers:
 
 http://devs.cloudimmunity.com/gotchas-and-common-mistakes-in-go-golang/
- 
+
+# Go proverbs:
+https://go-proverbs.github.io/
 
 # What I like about Go
 
