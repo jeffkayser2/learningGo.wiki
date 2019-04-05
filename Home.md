@@ -1,7 +1,7 @@
 # Learning about Go programming
 Books: https://github.com/golang/go/wiki/Books
 
-I have purchased a large number of Go books.  (Watch for Packt specials.  They had a sale where each tech book was $5, so I bought 20 books, mostly about Go -- of course.)  My favorites:
+I have purchased a large number of Go books.  (Watch for Packt specials.  They had a sale where each tech book was $5, so I bought 20 books, mostly about Go.)  My favorites:
 
 ## The Go Programming Language
 
